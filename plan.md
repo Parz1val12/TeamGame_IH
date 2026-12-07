@@ -30,15 +30,15 @@
 
 | # | Part | Who builds it | Done? |
 |---|---|---|---|
-| 1 | Player with idle, run, and jump animations | Hailey | No |
+| 1 | Player with idle, run, and jump animations | Hailey | Yes |
 | 2 | Our own controls (Input Map) | Ian | Yes |
 | 3 | Camera that follows the player | Ian | Yes |
 | 4 | Tile level with a background layer | Hailey | No |
 | 5 | Moving platform (RPG: moving obstacle) | Ian | No |
-| 6 | Pickups | Hailey | No |
+| 6 | Pickups | Hailey | Yes |
 | 7 | Score on screen (GameManager) | Ian | Yes |
 | 8 | Killzone for falling and the enemy | Ian | Yes |
 | 9 | Enemy that moves between walls | Ian | No |
 | 10 | Signs with a pixel font | Hailey | No |
 | 11 | Music that keeps playing on restart | Ian | No |
-| 12 | Pickup sound | Hailey | No |
+| 12 | Pickup sound | Hailey | Yes |
