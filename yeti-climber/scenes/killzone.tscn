@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://02we6flb0mle"]
+
+[node name="Killzone" type="Area2D" unique_id=342607798]
+
+[node name="Timer" type="Timer" parent="." unique_id=1809318276]
+wait_time = 0.6
